@@ -1,0 +1,95 @@
+# ==================== DEPENDENCIES ====================
+node_modules/
+client/node_modules/
+server/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==================== ENVIRONMENT VARIABLES ====================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# ==================== OS FILES ====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# ==================== IDE/EDITOR ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.sublime-project
+*.sublime-workspace
+
+# ==================== BUILD & DIST ====================
+build/
+dist/
+.next/
+out/
+
+# ==================== CACHE FILES ====================
+.cache/
+client/.cache/
+server/.cache/
+.parcel-cache/
+.eslintcache
+node_modules/.cache/
+client/node_modules/.cache/
+
+# ==================== LOGS ====================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ==================== REACT SPECIFIC ====================
+client/build/
+client/dist/
+client/.env.local
+client/coverage/
+
+# ==================== BACKEND SPECIFIC ====================
+server/uploads/
+server/temp/
+server/coverage/
+
+# ==================== TESTING ====================
+coverage/
+.nyc_output/
+
+# ==================== DATABASE ====================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================== TEMPORARY FILES ====================
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# ==================== DOCKER ====================
+docker-compose.override.yml
+
+# ==================== MISC ====================
+.turbo/
+.vercel/
+.netlify/
+*.pem
