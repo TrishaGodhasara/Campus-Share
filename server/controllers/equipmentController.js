@@ -60,12 +60,12 @@ exports.updateEquipment = async (req, res, next) => {
       return res.status(403).json({ success: false, message: 'Not authorized' });
     }
 
+    const previousStatus = equipment.currentStatus;
     Object.assign(equipment, req.body);
     await equipment.save();
 
     await cacheDel(`equipment:${req.params.id}`);
 
-    const previousStatus = equipment.currentStatus;
     if (req.body.currentStatus && req.body.currentStatus !== previousStatus) {
       req.io?.to(`equipment:${equipment._id}`).emit('equipment-status-updated', {
         equipmentId: equipment._id,
